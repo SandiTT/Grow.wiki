@@ -1,1 +1,1 @@
-https://github.com/SandiTT/OpenWrt-x86_64-firmware/suites/4722106347/artifacts/129940128
+https://github.com/SandiTT/OpenWrt-x86_64-firmware/releases/download/2021.12.21-1832/openwrt-x86-64-generic-squashfs-rootfs.img
